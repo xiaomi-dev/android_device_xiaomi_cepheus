@@ -10,3 +10,6 @@ persist.vendor.fingerprint.udfps.control_illumination=true
 # warnings from libqcodec2 during HEVC playback (~856 lines/boot otherwise);
 # shell setprop is selinux-denied for this prop, init sets it from here.
 vendor.qc2.log.msg=ERROR
+
+# NXP HAL verbose trace gate (set by init; shell cannot setprop)
+persist.nfc.vendor_debug_enabled=true
